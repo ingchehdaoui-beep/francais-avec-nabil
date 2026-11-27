@@ -176,6 +176,13 @@ footer a{text-decoration:none;margin-inline-start:14px}
 @media (prefers-reduced-motion:no-preference){.wa-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 2.4s infinite}@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}}
 .wa-link{color:#7ee2a8;font-weight:800}
 @media(max-width:600px){.wa-btn{width:56px;height:56px;padding:0;justify-content:center;right:14px;bottom:14px}.wa-btn span{display:none}}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.price{display:flex;align-items:baseline;gap:10px;margin:4px 0 14px}.price b{font:700 56px/1 Fraunces,serif}.price span{color:#d6defc;font-weight:700}
+.how{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:14px;counter-reset:h}
+.how li{counter-increment:h;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.how li::before{content:counter(h);grid-row:span 2;width:48px;height:48px;border-radius:14px;background:var(--red);color:#fff;display:grid;place-items:center;font:700 22px Fraunces,serif}
+.how b{font-size:17px}.how span{color:var(--mute)}
+@media(max-width:960px){.offer{grid-template-columns:1fr}}
 /* chatbot */
 .cb-btn{position:fixed;bottom:20px;left:20px;z-index:50;width:64px;height:64px;border-radius:50%;border:0;background:var(--red);color:#fff;cursor:pointer;box-shadow:0 16px 30px -10px rgba(229,56,59,.8);display:grid;place-items:center}
 .cb-btn svg{width:30px;height:30px}
@@ -225,7 +232,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
  <a class="logo" href="#top"><b>N</b>الفرنسية مع نبيل</a>
  <button class="menu" id="menu" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  <nav id="nav" aria-label="القائمة الرئيسية">
-  <a href="#methode">الطريقة</a><a href="#test">اختبر مستواك</a><a href="#parcours">المسارات</a><a href="#formations">الدورات</a><a href="#faq">أسئلة شائعة</a>
+  <a href="#methode">الطريقة</a><a href="#test">اختبر مستواك</a><a href="#parcours">المسارات</a><a href="#formations">الدورة التقوية</a><a href="#faq">أسئلة شائعة</a>
   <a class="btn p" href="#inscription">سجّل الآن</a>
  </nav>
 </div></header>
@@ -233,17 +240,17 @@ footer a{text-decoration:none;margin-inline-start:14px}
 <main id="top">
 <section class="hero band"><div class="wrap">
  <div>
-  <h1>الفرنسية من الصفر إلى الاحتراف، <em>درسًا بعد درس</em></h1>
-  <p class="lead">أبسط شرح، أوضح مثال، ونتيجة سريعة. أكثر من 1200 درس مرتب في مسارات واضحة، واختبار يحدد لك من أين تبدأ.</p>
+  <h1>حافظ القواعد ولكن <em>كتبلوكا</em> فاش تستعملها؟</h1>
+  <p class="lead">الدورة التقوية مع الأستاذ نبيل: 3 أشهر لتكتب وتتواصل بالفرنسية بدون أخطاء. نربط بين ضبط القواعد واستعمالها في الكتابة والتواصل، مع تصحيح مباشر من الأستاذ.</p>
   <div class="cta">
-   <a class="btn p" href="#test"><svg><use href="#i-test"/></svg>اختبر مستواك مجانًا</a>
-   <a class="btn w" href="#parcours"><svg><use href="#i-play"/></svg>ابدأ الدرس الأول</a>
-   <a class="btn g" href="https://wa.me/212652104168" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>واتساب الأستاذ</a>
+   <a class="btn p" href="#formations"><svg><use href="#i-test"/></svg>اكتشف الدورة التقوية</a>
+   <a class="btn g" href="#test" style="color:#fff">اختبر مستواك مجانًا</a>
+      <a class="btn g" href="https://wa.me/212652104168" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>واتساب الأستاذ</a>
   </div>
   <div class="trust">
    <span><svg><use href="#i-check"/></svg>شرح بالعربية والدارجة</span>
-   <span><svg><use href="#i-check"/></svg>دروس قصيرة من 2 إلى 8 دقائق</span>
-   <span><svg><use href="#i-check"/></svg>متابعة مع الأستاذ</span>
+   <span><svg><use href="#i-check"/></svg>3 أشهر · 300 درهم</span>
+   <span><svg><use href="#i-check"/></svg>تصحيح الكتابي والشفوي</span>
   </div>
  </div>
  <div class="stage">
@@ -272,7 +279,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
  <div class="steps">
   <div class="step"><div class="ico"><svg><use href="#i-test"/></svg></div><h3>اعرف مستواك</h3><p>اختبار من 10 أسئلة يحدد نقطة انطلاقك في دقيقتين.</p></div>
   <div class="step"><div class="ico"><svg><use href="#i-path"/></svg></div><h3>اتبع المسار</h3><p>دروس قصيرة بالترتيب، من القراءة إلى الأزمنة، مع متابعة تقدمك.</p></div>
-  <div class="step"><div class="ico"><svg><use href="#i-user"/></svg></div><h3>تقدّم مع الأستاذ</h3><p>في الدورات المؤطرة: تمارين مصححة ومتابعة شخصية لتصل أسرع.</p></div>
+  <div class="step"><div class="ico"><svg><use href="#i-user"/></svg></div><h3>تقدّم مع الأستاذ</h3><p>في الدورة التقوية: تكتب وتتكلم، والأستاذ يصحح لك مباشرة.</p></div>
  </div>
 </div></section>
 
@@ -298,19 +305,31 @@ footer a{text-decoration:none;margin-inline-start:14px}
 </div></section>
 
 <section id="formations" class="band" style="background:var(--soft)"><div class="wrap">
- <div class="head"><div class="kick">الدورات التكوينية</div><h2>اختصر الطريق مع الأستاذ نبيل</h2><p class="lead">الدروس المجانية تفتح لك الطريق، والدورات المؤطرة تختصره: متابعة شخصية وتمارين مصححة.</p></div>
- <div class="grid3">
-  <article class="course"><span class="lv">المستوى 1</span><h3>الانطلاقة: القراءة والنطق</h3>
-   <ul><li>قراءة الحروف والمقاطع</li><li>النطق الصحيح والحروف الصامتة</li><li>أولى الجمل اليومية</li></ul>
-   <a class="btn g" href="#inscription" data-c="الانطلاقة: القراءة والنطق">أريد هذه الدورة</a></article>
-  <article class="course f"><span class="badge">موصى بها للبداية الجادة</span><span class="lv">المستوى 2</span><h3>الأساس: الأفعال والتصريف</h3>
-   <ul><li>être و avoir في كل الأزمنة</li><li>المجموعات الثلاث للأفعال</li><li>تمارين تطبيقية مصححة</li></ul>
-   <a class="btn p" href="#inscription" data-c="الأساس: الأفعال والتصريف">أريد هذه الدورة</a></article>
-  <article class="course"><span class="lv">المستوى 3</span><h3>الطلاقة: التعبير والمحادثة</h3>
-   <ul><li>بناء الجمل والتعبير الكتابي</li><li>المحادثة في مواقف الحياة</li><li>تحضير الامتحانات والمقابلات</li></ul>
-   <a class="btn g" href="#inscription" data-c="الطلاقة: التعبير والمحادثة">أريد هذه الدورة</a></article>
+ <div class="head"><div class="kick">الدورة التقوية</div><h2>من ضبط القواعد إلى استعمالها</h2><p class="lead">أغلب المتعلمين حافظين la conjugaison وضابطين la grammaire، ولكن فاش كيجي وقت الاستعمال في الكتابة ولا الكلام، كيتبلوكاو. هاد الدورة كتربط بين القواعد واستعمالها.</p></div>
+ <div class="offer">
+  <article class="course f">
+   <span class="badge">التسجيل مفتوح</span>
+   <span class="lv">دورة تقوية · 3 أشهر</span>
+   <h3 style="font-size:26px">الدورة التقوية في اللغة الفرنسية</h3>
+   <div class="price"><b>300</b><span>درهم للدورة كاملة</span></div>
+   <ul>
+    <li>تكتب des expressions و des productions écrites بطريقة صحيحة</li>
+    <li>تتواصل بالفرنسية بدون أخطاء</li>
+    <li>الأستاذ حاضر معك من الأول حتى الآخر</li>
+    <li>تصحيح كتابي وشفوي لجملك</li>
+   </ul>
+   <a class="btn w" href="#inscription" data-c="الدورة التقوية (3 أشهر، 300 درهم)">سجّل في الدورة</a>
+  </article>
+  <div>
+   <h3>كيف تجري الدورة؟</h3>
+   <ol class="how">
+    <li><b>ضبط القواعد</b><span>في مجموعة واتساب مغلقة: الدرس على شكل فيديو، تشاهده وتفهم القواعد مزيان.</span></li>
+    <li><b>الاستعمال في الكتابة</b><span>في مجموعة واتساب مفتوحة: تكوّن جملك بنفسك، والأستاذ يصحح لك au niveau de l'écrit.</span></li>
+    <li><b>الاستعمال في التواصل</b><span>تقول جملك شفويًا، والأستاذ يصحح لك au niveau de l'oral.</span></li>
+   </ol>
+   <p class="note">طريقة بسيطة جدًا، يستفيد منها أي واحد، تربط بين النظري والتطبيقي.</p>
+  </div>
  </div>
- <p class="note">نموذج للعرض: أسماء الدورات ومحتواها ومددها وأثمنتها يحددها الأستاذ نبيل.</p>
 </div></section>
 
 <section id="avis" class="band"><div class="wrap">
@@ -344,7 +363,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
    <label>المدينة<input id="fcity" autocomplete="address-level2"></label>
   </div>
   <label>مستواك الحالي<select id="flevel"><option>مبتدئ (من الصفر)</option><option>أساسي</option><option>متوسط</option><option>متقدم</option></select></label>
-  <label>الدورة المطلوبة<select id="fcourse"><option>الانطلاقة: القراءة والنطق</option><option>الأساس: الأفعال والتصريف</option><option>الطلاقة: التعبير والمحادثة</option><option>لا أعرف بعد، أريد نصيحة</option></select></label>
+  <label>الطلب<select id="fcourse"><option>الدورة التقوية (3 أشهر، 300 درهم)</option><option>أريد معلومات أكثر قبل التسجيل</option></select></label>
   <button class="btn p" type="submit"><svg><use href="#i-wa"/></svg>أرسل طلبي عبر واتساب</button>
   <div class="ok" id="ok" role="status"></div>
  </form>
@@ -430,16 +449,16 @@ const Q=[
  ['أكمل: <span class="fr">Quand j’étais petit, je ___ au football.</span>',['joue','jouais','jouerai','ai joué'],1]
 ];
 const LV=[
- {min:0,lvl:'مبتدئ',f:'مبتدئ (من الصفر)',path:0,c:'الانطلاقة: القراءة والنطق',t:'ابدأ من المسار 1: القراءة. ستبني أساسًا صلبًا في النطق قبل القواعد.'},
- {min:4,lvl:'أساسي',f:'أساسي',path:1,c:'الأساس: الأفعال والتصريف',t:'تقرأ وتفهم الكلمات الأساسية. الخطوة التالية: إتقان être و avoir ثم الحاضر.'},
- {min:7,lvl:'متوسط',f:'متوسط',path:3,c:'الأساس: الأفعال والتصريف',t:'لديك أساس جيد. ركّز على الأزمنة: الماضي المركب، المستقبل والماضي الناقص.'},
- {min:9,lvl:'متقدم',f:'متقدم',path:3,c:'الطلاقة: التعبير والمحادثة',t:'مستواك جيد جدًا. ما ينقصك الآن هو الممارسة والتعبير، وهنا تفيدك الدورة المؤطرة.'}
+ {min:0,lvl:'مبتدئ',f:'مبتدئ (من الصفر)',path:0,c:'الدورة التقوية (3 أشهر، 300 درهم)',t:'ابدأ من المسار 1: القراءة. ستبني أساسًا صلبًا في النطق قبل القواعد.'},
+ {min:4,lvl:'أساسي',f:'أساسي',path:1,c:'الدورة التقوية (3 أشهر، 300 درهم)',t:'تقرأ وتفهم الكلمات الأساسية. الخطوة التالية: إتقان être و avoir ثم الحاضر.'},
+ {min:7,lvl:'متوسط',f:'متوسط',path:3,c:'الدورة التقوية (3 أشهر، 300 درهم)',t:'لديك أساس جيد. ركّز على الأزمنة: الماضي المركب، المستقبل والماضي الناقص.'},
+ {min:9,lvl:'متقدم',f:'متقدم',path:3,c:'الدورة التقوية (3 أشهر، 300 درهم)',t:'مستواك جيد جدًا. ما ينقصك الآن هو الاستعمال في الكتابة والتواصل، وهذا بالضبط هدف الدورة التقوية.'}
 ];
 const box=$('qbox');let qi=0,score=0;
 function showQ(){if(qi===Q.length)return showR();const [q,o]=Q[qi];
  box.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="qn">السؤال ${qi+1} من ${Q.length}</div><div class="qq">${q}</div><div class="opts">${o.map((x,i)=>`<button data-i="${i}">${x}</button>`).join('')}</div>`}
 function showR(){const r=[...LV].reverse().find(l=>score>=l.min);
- box.innerHTML=`<div class="bar"><i style="width:100%"></i></div><div class="res"><p class="qn">نتيجتك: ${score} من ${Q.length}</p><h3>مستواك: <span class="lvl">${r.lvl}</span></h3><p>${r.t}</p><div class="cta"><button class="btn p" id="goPath">ابدأ مسارك الآن</button><a class="btn g" href="#inscription" id="goReg">أريد دورة مؤطرة</a><button class="btn g" id="again">أعد الاختبار</button></div></div>`;
+ box.innerHTML=`<div class="bar"><i style="width:100%"></i></div><div class="res"><p class="qn">نتيجتك: ${score} من ${Q.length}</p><h3>مستواك: <span class="lvl">${r.lvl}</span></h3><p>${r.t}</p><div class="cta"><button class="btn p" id="goPath">ابدأ مسارك الآن</button><a class="btn g" href="#inscription" id="goReg">الدورة التقوية</a><button class="btn g" id="again">أعد الاختبار</button></div></div>`;
  $('goPath').onclick=()=>openPath(r.path);
  $('goReg').onclick=()=>{setSel('fcourse',r.c);setSel('flevel',r.f)};
  $('again').onclick=()=>{qi=0;score=0;showQ()}}
@@ -462,13 +481,14 @@ $('form').addEventListener('submit',e=>{e.preventDefault();
    k = كلمات مفتاحية (عربية، دارجة، فرنسية) ، q = السؤال كما يظهر ، a = الجواب ، go = زر إجراء اختياري */
 const KB=[
  {q:'كيف أبدأ إذا كنت من الصفر؟',k:['صفر','مبتدئ','نبدا','نبدأ','ابدا','أبدأ','بداية','debut','zero','commencer'],a:'مرحبا بك! ابدأ باختبار المستوى (دقيقتان)، ثم تابع المسار 1: تعلم القراءة، درسًا بعد درس وبالترتيب.',go:['اختبر مستواك','#test']},
- {q:'هل الدروس مجانية؟',k:['مجان','فابور','بلاش','gratuit','free','بالمجان','fabor','batel'],a:'نعم، كل دروس الفيديو في المسارات مجانية على يوتيوب وفيسبوك.\nأما الدورات التكوينية المؤطرة (متابعة شخصية وتمارين مصححة) فهي بمقابل.',go:['شاهد الدروس','#parcours']},
- {q:'ما هي الدورات المتوفرة؟',k:['دورة','دورات','تكوين','formation','cours','كورس','برنامج'],a:'هناك ثلاث دورات حسب المستوى:\n1. الانطلاقة: القراءة والنطق\n2. الأساس: الأفعال والتصريف\n3. الطلاقة: التعبير والمحادثة',go:['اطلع على الدورات','#formations']},
- {q:'كم ثمن الدورة؟',k:['ثمن','بشحال','شحال','سعر','تمن','prix','tarif','combien','فلوس','درهم','chhal','bchhal','ch7al','b9ach','dh'],a:'الثمن يختلف حسب الدورة والمدة. أرسل للأستاذ نبيل رسالة على واتساب وسيرسل لك التفاصيل والعروض الحالية.',wa:'السلام عليكم، أريد معرفة ثمن الدورات.'},
- {q:'هل الدراسة عن بعد أم حضوريًا؟',k:['بعد','حضوري','اونلاين','أونلاين','online','en ligne','presentiel','فاس','مكان','زوم','zoom'],a:'لمعرفة طريقة الدراسة ومواعيد الدورة القادمة، راسل الأستاذ نبيل مباشرة على واتساب.',wa:'السلام عليكم، هل الدورة عن بعد أم حضوريًا؟ ومتى تبدأ الدورة القادمة؟'},
- {q:'كم من الوقت أحتاج لأتقن الفرنسية؟',k:['وقت','مدة','شهر','شهور','سرعة','بسرعة','temps','durée','combien de temps','قداش'],a:'يعتمد ذلك على مستواك ووقت المراجعة اليومي. الدروس قصيرة (2 إلى 8 دقائق)، والمهم هو الانتظام: درس كل يوم مع التطبيق.\nاختبار المستوى يحدد لك نقطة الانطلاق.',go:['اختبر مستواك','#test']},
+ {q:'لمن هذه الدورة؟',k:['لمن','بلوكا','كنتبلوكا','كتبلوكا','bloque','نتكلم','نكتب','الكلام','الكتابة','أخطاء','اخطاء','غلط','fautes','expression','communication','kanbloki','kantbloka','nhder','nkteb'],a:'للي حافظ la conjugaison وضابط la grammaire، ولكن فاش كيجي يستعمل القواعد في الكتابة ولا في الكلام كيتبلوكا. الدورة كتربط بين القواعد واستعمالها.',go:['اختبر مستواك','#test']},
+ {q:'هل الدروس مجانية؟',k:['مجان','فابور','بلاش','gratuit','free','بالمجان','fabor','batel'],a:'نعم، كل دروس الفيديو في المسارات مجانية على يوتيوب وفيسبوك.\nأما الدورة التقوية (3 أشهر، تصحيح مباشر من الأستاذ) فثمنها 300 درهم.',go:['شاهد الدروس','#parcours']},
+ {q:'ما هي الدورة التقوية؟',k:['دورة','دورات','تكوين','formation','cours','كورس','برنامج','تقوية','dawra','formation','takwiya'],a:'الدورة التقوية مدتها 3 أشهر. الهدف: بعد 3 أشهر تكون قادر تكتب des expressions و des productions écrites بطريقة صحيحة بدون أخطاء، وتتواصل بدون أخطاء.\nكنربطو بين ضبط القواعد واستعمالها في الكتابة والتواصل.',go:['تفاصيل الدورة','#formations']},
+ {q:'كم ثمن الدورة؟',k:['ثمن','بشحال','شحال','سعر','تمن','prix','tarif','combien','فلوس','درهم','chhal','bchhal','ch7al','b9ach','dh'],a:'ثمن الدورة التقوية هو 300 درهم فقط، للدورة كاملة (3 أشهر).',go:['سجّل الآن','#inscription']},
+ {q:'كيف تجري الدورة؟',k:['بعد','حضوري','اونلاين','أونلاين','online','en ligne','presentiel','زوم','zoom','كيفاش','طريقة','مجموعة','groupe','جروب','كروب','واتساب','kifach','kifash','katdouz','katdoz','tari9a','groupe','grp'],a:'الدورة كتكون في مجموعتين ديال واتساب:\n1. مجموعة مغلقة فيها الدرس على شكل فيديو، كتشاهدو وكتفهم القواعد مزيان.\n2. مجموعة مفتوحة فيها التطبيق: كتكوّن جمل، والأستاذ كيصحح لك في الكتابة، ومن بعد في الشفوي.\nالأستاذ حاضر معكم من الأول حتى الآخر.',go:['تفاصيل الدورة','#formations']},
+ {q:'كم مدة الدورة؟',k:['وقت','مدة','شهر','شهور','سرعة','بسرعة','temps','durée','combien de temps','قداش','chhal mn wa9t'],a:'الدورة التقوية مدتها 3 أشهر. وفي الدروس المجانية، كل درس قصير (من 2 إلى 8 دقائق)، والمهم هو الانتظام.',go:['تفاصيل الدورة','#formations']},
  {q:'هل الدروس مناسبة للأطفال؟',k:['طفل','أطفال','اطفال','ولدي','بنتي','enfant','تلميذ','تلاميذ','صغير','weld','wlad','drari','bent','tfl'],a:'نعم، مسار القراءة مناسب للأطفال والمبتدئين، وفيه درس خاص: «تعلم القراءة بسرعة للأطفال والمبتدئين».',go:['مسار القراءة','path:0']},
- {q:'كيف أسجل في دورة؟',k:['سجل','تسجيل','نسجل','inscri','inscription','انخرط','اشترك','nsejel','tsjil','nsjl'],a:'املأ استمارة التسجيل في أسفل الصفحة (الاسم، المستوى، الدورة)، وستصل رسالتك مباشرة إلى الأستاذ عبر واتساب.',go:['استمارة التسجيل','#inscription']},
+ {q:'كيف أسجل في دورة؟',k:['سجل','تسجيل','نسجل','inscri','inscription','انخرط','اشترك','nsejel','tsjil','nsjl'],a:'املأ استمارة التسجيل في أسفل الصفحة (الاسم، المدينة، المستوى)، وستصل رسالتك مباشرة إلى الأستاذ عبر واتساب.',go:['استمارة التسجيل','#inscription']},
  {q:'كيف أتواصل مع الأستاذ؟',k:['تواصل','اتصل','رقم','واتساب','whatsapp','numero','numéro','عنوان','adresse','هاتف'],a:'واتساب: 0652-104168\nالعنوان: Rue Narjis 202، فاس',wa:'السلام عليكم أستاذ نبيل،'},
  {q:'كيف أتقن تصريف الأفعال؟',k:['تصريف','افعال','أفعال','conjugaison','verbe','être','avoir','etre'],a:'ابدأ بالفعلين être و avoir (المسار 2)، ثم أفعال المجموعتين الأولى والثانية في الحاضر (المسار 3)، ثم باقي الأزمنة (المسار 4).',go:['مسار être و avoir','path:1']},
  {q:'أجد صعوبة في النطق والقراءة',k:['نطق','قراءة','نقرا','نقرأ','prononciation','lire','lecture','حروف'],a:'هذا طبيعي في البداية. مسار القراءة يشرح نطق الحروف والمقاطع والحروف التي لا تُنطق، خطوة بخطوة.',go:['مسار القراءة','path:0']}
