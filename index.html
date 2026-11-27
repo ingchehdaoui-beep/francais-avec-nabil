@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الفرنسية مع نبيل</title>
+<meta name="description" content="تعلم الفرنسية من الصفر إلى الاحتراف مع الأستاذ نبيل: مسارات مرتبة، اختبار مستوى مجاني، دورات تكوينية ومساعد يجيب عن أسئلتك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: معلم قريب وواضح، ثقة هادئة، احترافية بلا مبالغة
+   IDEA: دفتر القسم والسبورة — الطريق يُقطع درسًا بعد درس
+   PICTURE: سبورة كبيرة مائلة مع كلمات فرنسية ونطقها، وبطاقات أفعال تطفو حولها، على خلفية أسطر الدفتر
+   COLOUR/TYPE: أزرق فرنسي عميق مهيمن، أبيض، أحمر واحد للفعل — Cairo للعربية، Fraunces للفرنسية
+   LAYOUT: رأس ثابت، بطل كامل، أرقام، الطريقة، اختبار، مسارات، دورات، آراء، أسئلة، تسجيل، تذييل + مساعد عائم */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f7f9ff,#070d24);--ink:light-dark(#0c1533,#eef1fb);--mute:light-dark(#4d587c,#a6b0d4);
+ --blue:#1a3cb0;--deep:#0b1f6b;--soft:light-dark(#e8eefd,#111c44);--red:#e5383b;--line:light-dark(#dce3f4,#233063);
+ --card:light-dark(#ffffff,#0e1738);--sh:0 18px 40px -22px rgba(12,30,100,.35);--hi:light-dark(#1a3cb0,#8ea8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+a{color:inherit}img{max-width:100%}
+.fr{font-family:Fraunces,Georgia,serif;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1180px;margin:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+h1,h2,h3{line-height:1.2;margin:0 0 .45em;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,56px);font-weight:900}
+h2{font-size:clamp(27px,3.6vw,40px);font-weight:900}
+h3{font-size:19px;font-weight:800}
+p{margin:0 0 1em;max-width:64ch}
+.lead{font-size:18px;color:var(--mute)}
+.head{margin-bottom:clamp(22px,3vw,36px)}
+.kick{display:inline-flex;gap:8px;align-items:center;font-weight:800;color:var(--red);font-size:15px;margin-bottom:8px}
+.kick::before{content:"";width:22px;height:3px;border-radius:3px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border-radius:14px;border:2px solid transparent;font:800 16px Cairo,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.p{background:var(--red);color:#fff;box-shadow:0 12px 24px -12px rgba(229,56,59,.8)}
+.btn.p:hover{transform:translateY(-2px)}
+.btn.g{border-color:currentColor;background:transparent;color:inherit}
+.btn.w{background:#fff;color:var(--deep)}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid #ffbf3c;outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px)}
+.logo{font-weight:900;font-size:19px;text-decoration:none;display:flex;gap:10px;align-items:center;white-space:nowrap}
+.logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#fff 0 55%,#ffd9da);color:var(--blue);font:700 21px Fraunces,serif}
+nav{display:flex;gap:2px;margin-inline-start:auto;align-items:center}
+nav a{text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:700;font-size:15px}
+nav a:hover{background:rgba(255,255,255,.12)}
+nav .btn{min-height:42px;padding:6px 16px;margin-inline-start:6px}
+.menu{display:none;margin-inline-start:auto;background:none;border:0;color:#fff;width:46px;height:46px;border-radius:12px;cursor:pointer}
+.menu svg{width:26px;height:26px}
+/* hero */
+.hero{position:relative;color:#fff;background:radial-gradient(900px 500px at 15% 10%,#2b56e0 0,transparent 60%),linear-gradient(160deg,#16359e,#0b1f6b 70%);overflow:hidden;padding-bottom:clamp(80px,10vw,130px)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 34px);mask:linear-gradient(#000,transparent 90%)}
+.hero::after{content:"";position:absolute;top:0;bottom:0;inset-inline-end:7%;width:2px;background:rgba(229,56,59,.55)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .lead{color:#d6defc}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(229,56,59,.75) 62% 90%,transparent 90%)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;color:#c9d3fb;font-size:15px}
+.trust span{display:flex;gap:8px;align-items:center}.trust svg{width:18px;height:18px;color:#7ee2a8}
+.stage{position:relative;padding:24px 10px 36px}
+.board{background:linear-gradient(160deg,#1d4a3c,#143a2f);border:12px solid #8a5a2b;border-radius:16px;box-shadow:0 34px 60px -24px rgba(0,0,0,.7),inset 0 0 80px rgba(0,0,0,.35);padding:24px 26px 22px;position:relative;transform:rotate(-1.5deg)}
+.board .t{color:#f8e9b3;font-size:15px;margin-bottom:6px;font-weight:700}
+.board .row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.board .row:last-of-type{border-bottom:0}
+.board .w{font-size:clamp(21px,2.8vw,31px);color:#fff;text-align:left}
+.board .s{font-size:15px;color:#ffd0d0}.board .ar{font-size:15.5px;color:#cfe8dc}
+.board .chalk{position:absolute;bottom:-20px;inset-inline-start:40px;width:74px;height:12px;background:#f3f3ee;border-radius:3px;transform:rotate(-6deg)}
+.chip{position:absolute;background:#fff;color:var(--deep);border-radius:14px;padding:8px 14px;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);font-weight:800;font-size:15px;display:flex;gap:8px;align-items:center}
+.chip i{font-style:normal;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--red);color:#fff;font-size:13px}
+.chip.a{top:-4px;inset-inline-start:-6px}.chip.b{bottom:4px;inset-inline-end:-4px}
+@media (prefers-reduced-motion:no-preference){.board .row{animation:wr .7s both}.board .row:nth-of-type(2){animation-delay:.25s}.board .row:nth-of-type(3){animation-delay:.5s}.board .row:nth-of-type(4){animation-delay:.75s}@keyframes wr{from{opacity:0;transform:translateX(14px)}}.chip{animation:fl 5s ease-in-out infinite}.chip.b{animation-delay:-2.5s}@keyframes fl{50%{transform:translateY(-8px)}}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);margin-top:calc(-1 * clamp(56px,7vw,84px));position:relative;z-index:2}
+.stats div{padding:22px 16px;text-align:center}
+.stats div+div{border-inline-start:1px solid var(--line)}
+.stats strong{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:900;color:var(--hi);line-height:1.15}
+.stats span{color:var(--mute);font-size:15px}
+/* method */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative;counter-increment:s}
+.step::before{content:counter(s);position:absolute;top:18px;inset-inline-end:22px;font:700 56px/1 Fraunces,serif;color:var(--soft)}
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--soft);color:var(--hi);margin-bottom:14px}
+.ico svg{width:26px;height:26px}
+.step p{color:var(--mute);margin:0}
+/* quiz */
+.quiz{background:var(--soft)}
+.quiz .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:var(--sh);min-height:360px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),#ff7a6b);width:0;transition:width .35s}
+.qn{color:var(--mute);font-size:14px;font-weight:700}
+.qq{font-size:21px;font-weight:800;margin:6px 0 18px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{min-height:56px;text-align:start;padding:10px 16px;border:2px solid var(--line);border-radius:14px;background:transparent;color:var(--ink);font:700 17px Cairo,sans-serif;cursor:pointer;transition:border-color .15s,background .15s}
+.opts button:hover{border-color:var(--hi);background:var(--soft)}
+.res .lvl{display:inline-block;background:var(--red);color:#fff;padding:2px 14px;border-radius:10px;font-weight:900}
+.ql{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.ql li{display:flex;gap:10px;align-items:flex-start}.ql svg{width:22px;height:22px;flex:none;color:var(--red);margin-top:3px}
+/* paths */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tabs button{min-height:46px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 15px Cairo,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.ptop{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.ptop p{margin:0;color:var(--mute)}
+.meter{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--mute)}
+.meter b{width:140px;height:8px;border-radius:9px;background:var(--line);overflow:hidden}.meter b i{display:block;height:100%;background:#1f9d55}
+.lessons{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;counter-reset:l}
+.lessons li{counter-increment:l}
+.lessons button{width:100%;height:100%;display:flex;flex-direction:column;text-align:start;padding:0;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font:700 15.5px/1.5 Cairo,sans-serif;cursor:pointer;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.lessons button:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.th{position:relative;aspect-ratio:16/9;background:var(--deep);display:block;overflow:hidden}.th>svg{position:absolute;inset:0;width:100%;height:100%}
+.th::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.25))}
+.th .n{position:absolute;top:10px;inset-inline-start:10px;z-index:1;background:#fff;color:var(--deep);border-radius:10px;padding:0 10px;font-weight:900;font-size:14px}
+.th .n::before{content:"الدرس " counter(l)}
+.th .pl{position:absolute;z-index:1;bottom:10px;inset-inline-end:10px;width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.th .pl svg{width:20px;height:20px;color:#fff;margin-left:3px}
+.done .th .n{background:#1f9d55;color:#fff}.done .th .n::before{content:"✓ تمت المشاهدة"}
+.lt{padding:12px 14px 14px}
+/* courses */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.course{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--card);display:flex;flex-direction:column;position:relative}
+.course.f{background:linear-gradient(165deg,#1a3cb0,#0b1f6b);color:#fff;border-color:transparent;box-shadow:0 26px 50px -24px rgba(11,31,107,.8)}
+.course.f ul{color:#d6defc}
+.badge{position:absolute;top:-13px;inset-inline-start:22px;background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:3px 12px;border-radius:999px}
+.course .lv{font-weight:800;color:var(--red);font-size:14px}.course.f .lv{color:#ffb3b4}
+.course ul{list-style:none;padding:0;margin:8px 0 20px;color:var(--mute);display:grid;gap:8px}
+.course li{display:flex;gap:8px}.course li::before{content:"✓";font-weight:900;color:#1f9d55}
+.course.f li::before{color:#7ee2a8}
+.course .btn{margin-top:auto}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+/* avis */
+.avis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.av{background:var(--card);border:2px dashed var(--line);border-radius:20px;padding:24px;color:var(--mute)}
+.av .q{font:700 46px/1 Fraunces,serif;color:var(--red)}
+.av .who{display:flex;gap:10px;align-items:center;margin-top:12px}
+.av .who b{width:42px;height:42px;border-radius:50%;background:var(--soft)}
+/* faq */
+.faq{display:grid;gap:10px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px}
+summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:800;display:flex;justify-content:space-between;gap:12px;min-height:56px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--red);line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 20px 18px;margin:0;color:var(--mute)}
+/* form */
+.reg{background:linear-gradient(160deg,#16359e,#0b1f6b);color:#fff;position:relative;overflow:hidden}
+.reg .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:start;position:relative}
+.reg .lead{color:#d6defc}
+form{background:#fff;color:#0c1533;border-radius:22px;padding:clamp(20px,3vw,30px);display:grid;gap:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+label{font-weight:800;font-size:15px;display:grid;gap:6px}
+input,select,textarea{min-height:50px;border:2px solid #dce3f4;border-radius:12px;padding:8px 12px;font:16px Cairo,sans-serif;background:#fff;color:#0c1533;width:100%}
+input:focus,select:focus{border-color:var(--blue);outline:none}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ok{display:none;background:#eafaf0;border:1px solid #1f9d55;border-radius:12px;padding:14px;color:#0d4a28;font-weight:700}
+.contact{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.contact li{display:flex;gap:12px;align-items:center}
+.contact .ico{background:rgba(255,255,255,.12);color:#fff;margin:0;width:44px;height:44px;border-radius:12px}
+.contact .ico svg{width:22px;height:22px}
+footer{background:#050b22;color:#a6b0d4;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{text-decoration:none;margin-inline-start:14px}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(5,10,30,.82);display:none;place-items:center;z-index:60;padding:16px}
+.modal.on{display:grid}
+.mbox{background:var(--card);color:var(--ink);border-radius:18px;width:min(880px,100%);overflow:hidden}
+.vid{position:relative;aspect-ratio:16/9;background:#000}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;flex-wrap:wrap}
+/* chatbot */
+.cb-btn{position:fixed;bottom:20px;left:20px;z-index:50;width:64px;height:64px;border-radius:50%;border:0;background:var(--red);color:#fff;cursor:pointer;box-shadow:0 16px 30px -10px rgba(229,56,59,.8);display:grid;place-items:center}
+.cb-btn svg{width:30px;height:30px}
+.cb-btn .dot{position:absolute;top:4px;right:4px;width:16px;height:16px;border-radius:50%;background:#1f9d55;border:3px solid var(--bg)}
+.cb-hint{position:fixed;bottom:34px;left:96px;z-index:50;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-weight:700;font-size:14.5px;box-shadow:var(--sh)}
+.cb{position:fixed;bottom:96px;left:20px;z-index:55;width:min(380px,calc(100vw - 24px));height:min(580px,calc(100vh - 120px));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 70px -20px rgba(5,15,60,.55);display:none;flex-direction:column;overflow:hidden}
+.cb.on{display:flex}
+.cb-h{background:linear-gradient(135deg,#1a3cb0,#0b1f6b);color:#fff;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.cb-h .av2{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--blue);display:grid;place-items:center;font:700 21px Fraunces,serif;flex:none}
+.cb-h b{display:block;font-size:16px}.cb-h small{color:#b9f0cf;font-size:13px}
+.cb-h button{margin-inline-start:auto;background:rgba(255,255,255,.14);border:0;color:#fff;width:40px;height:40px;border-radius:12px;cursor:pointer;font-size:20px}
+.cb-m{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15.5px;line-height:1.65;white-space:pre-line}
+.msg.b{background:var(--card);border:1px solid var(--line);border-start-start-radius:4px;align-self:flex-start}
+.msg.u{background:var(--blue);color:#fff;border-start-end-radius:4px;align-self:flex-end}
+.msg a{font-weight:800;color:var(--hi)}
+.typing{display:flex;gap:4px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:bl 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.25}}
+.qr{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;border-top:1px solid var(--line);max-height:128px;overflow-y:auto}
+.qr button{border:1.5px solid var(--hi);color:var(--hi);background:transparent;border-radius:999px;padding:5px 12px;font:700 13.5px Cairo,sans-serif;cursor:pointer;min-height:36px}
+.qr button:hover{background:var(--soft)}
+.cb-f{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.cb-f input{min-height:46px;border-color:var(--line);background:var(--bg);color:var(--ink)}
+.cb-f button{flex:none;width:46px;height:46px;border-radius:12px;border:0;background:var(--blue);color:#fff;cursor:pointer;display:grid;place-items:center}
+.cb-f button svg{width:20px;height:20px;transform:scaleX(-1)}
+[dir=rtl] .cb-f button svg{transform:none}
+@media(max-width:960px){.hero .wrap,.reg .wrap,.quiz .wrap{grid-template-columns:1fr}.grid3,.steps,.avis{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-inline-start:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:860px){.menu{display:grid;place-items:center}nav{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;align-items:stretch;background:var(--deep);padding:10px 16px 16px}nav.on{display:flex}nav .btn{margin:6px 0 0}}
+@media(max-width:600px){.opts,.two{grid-template-columns:1fr}.hero::after{display:none}.chip{display:none}.board{padding:16px;transform:none}.board .row{grid-template-columns:1fr 1fr}.board .ar{display:none}.cb-hint{display:none}.lessons{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lt{padding:8px 10px 10px;font-size:14px}.th .pl{width:30px;height:30px;bottom:6px}.th .pl svg{width:14px;height:14px}.cb{bottom:92px;left:12px}.cb-btn{left:14px;bottom:14px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></symbol>
+ <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M21 20.5 3 12 21 3.5 18.5 12z"/></symbol>
+ <symbol id="i-test" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 4h6v3H9zM7 5.5H5v15h14v-15h-2M8.5 13l2 2 4-4.5"/></symbol>
+ <symbol id="i-path" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 19c3 0 3-4 7-4s4-6 7-6"/><circle cx="5" cy="19" r="2" fill="currentColor"/><circle cx="19" cy="9" r="2" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" d="M19 7V3l3 1.5L19 6"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 20c1.5-4 4.5-5.5 8-5.5s6.5 1.5 8 5.5"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></symbol>
+ <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9v6l5-3z"/></symbol>
+</svg>
+
+<header><div class="wrap">
+ <a class="logo" href="#top"><b>N</b>الفرنسية مع نبيل</a>
+ <button class="menu" id="menu" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <nav id="nav" aria-label="القائمة الرئيسية">
+  <a href="#methode">الطريقة</a><a href="#test">اختبر مستواك</a><a href="#parcours">المسارات</a><a href="#formations">الدورات</a><a href="#faq">أسئلة شائعة</a>
+  <a class="btn p" href="#inscription">سجّل الآن</a>
+ </nav>
+</div></header>
+
+<main id="top">
+<section class="hero band"><div class="wrap">
+ <div>
+  <h1>الفرنسية من الصفر إلى الاحتراف، <em>درسًا بعد درس</em></h1>
+  <p class="lead">أبسط شرح، أوضح مثال، ونتيجة سريعة. أكثر من 1200 درس مرتب في مسارات واضحة، واختبار يحدد لك من أين تبدأ.</p>
+  <div class="cta">
+   <a class="btn p" href="#test"><svg><use href="#i-test"/></svg>اختبر مستواك مجانًا</a>
+   <a class="btn w" href="#parcours"><svg><use href="#i-play"/></svg>ابدأ الدرس الأول</a>
+  </div>
+  <div class="trust">
+   <span><svg><use href="#i-check"/></svg>شرح بالعربية والدارجة</span>
+   <span><svg><use href="#i-check"/></svg>دروس قصيرة من 2 إلى 8 دقائق</span>
+   <span><svg><use href="#i-check"/></svg>متابعة مع الأستاذ</span>
+  </div>
+ </div>
+ <div class="stage">
+  <div class="board" aria-label="سبورة: كلمات فرنسية مع نطقها ومعناها">
+   <div class="t">درس اليوم</div>
+   <div class="row"><span class="w fr">Bonjour</span><span class="s">بونجور</span><span class="ar">صباح الخير</span></div>
+   <div class="row"><span class="w fr">J'apprends</span><span class="s">جابغون</span><span class="ar">أنا أتعلم</span></div>
+   <div class="row"><span class="w fr">le français</span><span class="s">لو فغونسي</span><span class="ar">الفرنسية</span></div>
+   <div class="row"><span class="w fr">avec Nabil</span><span class="s">أفيك نبيل</span><span class="ar">مع نبيل</span></div>
+   <span class="chalk" aria-hidden="true"></span>
+  </div>
+  <div class="chip a" aria-hidden="true"><i>1</i><span class="fr">je suis</span></div>
+  <div class="chip b" aria-hidden="true"><i>2</i><span class="fr">j'ai</span></div>
+ </div>
+</div></section>
+
+<div class="band" style="padding-block:0"><div class="wrap stats">
+ <div><strong>+1 مليون</strong><span>متابع على فيسبوك</span></div>
+ <div><strong>+213 ألف</strong><span>مشترك على يوتيوب</span></div>
+ <div><strong>+1200</strong><span>درس فيديو مجاني</span></div>
+ <div><strong>4</strong><span>مسارات مرتبة</span></div>
+</div></div>
+
+<section id="methode" class="band"><div class="wrap">
+ <div class="head"><div class="kick">الطريقة</div><h2>ثلاث خطوات لتتقن الفرنسية</h2><p class="lead">لا حاجة للبحث بين مئات الفيديوهات. كل شيء مرتب لك من البداية.</p></div>
+ <div class="steps">
+  <div class="step"><div class="ico"><svg><use href="#i-test"/></svg></div><h3>اعرف مستواك</h3><p>اختبار من 10 أسئلة يحدد نقطة انطلاقك في دقيقتين.</p></div>
+  <div class="step"><div class="ico"><svg><use href="#i-path"/></svg></div><h3>اتبع المسار</h3><p>دروس قصيرة بالترتيب، من القراءة إلى الأزمنة، مع متابعة تقدمك.</p></div>
+  <div class="step"><div class="ico"><svg><use href="#i-user"/></svg></div><h3>تقدّم مع الأستاذ</h3><p>في الدورات المؤطرة: تمارين مصححة ومتابعة شخصية لتصل أسرع.</p></div>
+ </div>
+</div></section>
+
+<section id="test" class="band quiz"><div class="wrap">
+ <div>
+  <div class="kick">اختبار مجاني</div>
+  <h2>ما هو مستواك في الفرنسية؟</h2>
+  <p class="lead">10 أسئلة قصيرة تتدرج من السهل إلى الصعب. في النهاية:</p>
+  <ul class="ql">
+   <li><svg><use href="#i-check"/></svg>تعرف مستواك الحقيقي</li>
+   <li><svg><use href="#i-check"/></svg>نفتح لك المسار المناسب لتبدأ منه</li>
+   <li><svg><use href="#i-check"/></svg>نقترح عليك الدورة التي تناسبك</li>
+  </ul>
+ </div>
+ <div class="qbox" id="qbox" aria-live="polite"></div>
+</div></section>
+
+<section id="parcours" class="band"><div class="wrap">
+ <div class="head"><div class="kick">الدروس المجانية</div><h2>مسارات التعلم</h2><p class="lead">تابع الدروس بالترتيب. كل درس تشاهده يُعلَّم تلقائيًا.</p></div>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div class="ptop"><p id="pdesc"></p><div class="meter"><b><i id="mbar"></i></b><span id="prog"></span></div></div>
+ <ol class="lessons" id="lessons"></ol>
+</div></section>
+
+<section id="formations" class="band" style="background:var(--soft)"><div class="wrap">
+ <div class="head"><div class="kick">الدورات التكوينية</div><h2>اختصر الطريق مع الأستاذ نبيل</h2><p class="lead">الدروس المجانية تفتح لك الطريق، والدورات المؤطرة تختصره: متابعة شخصية وتمارين مصححة.</p></div>
+ <div class="grid3">
+  <article class="course"><span class="lv">المستوى 1</span><h3>الانطلاقة: القراءة والنطق</h3>
+   <ul><li>قراءة الحروف والمقاطع</li><li>النطق الصحيح والحروف الصامتة</li><li>أولى الجمل اليومية</li></ul>
+   <a class="btn g" href="#inscription" data-c="الانطلاقة: القراءة والنطق">أريد هذه الدورة</a></article>
+  <article class="course f"><span class="badge">موصى بها للبداية الجادة</span><span class="lv">المستوى 2</span><h3>الأساس: الأفعال والتصريف</h3>
+   <ul><li>être و avoir في كل الأزمنة</li><li>المجموعات الثلاث للأفعال</li><li>تمارين تطبيقية مصححة</li></ul>
+   <a class="btn p" href="#inscription" data-c="الأساس: الأفعال والتصريف">أريد هذه الدورة</a></article>
+  <article class="course"><span class="lv">المستوى 3</span><h3>الطلاقة: التعبير والمحادثة</h3>
+   <ul><li>بناء الجمل والتعبير الكتابي</li><li>المحادثة في مواقف الحياة</li><li>تحضير الامتحانات والمقابلات</li></ul>
+   <a class="btn g" href="#inscription" data-c="الطلاقة: التعبير والمحادثة">أريد هذه الدورة</a></article>
+ </div>
+ <p class="note">نموذج للعرض: أسماء الدورات ومحتواها ومددها وأثمنتها يحددها الأستاذ نبيل.</p>
+</div></section>
+
+<section id="avis" class="band"><div class="wrap">
+ <div class="head"><div class="kick">آراء المتعلمين</div><h2>ماذا يقول المشاركون في الدورات</h2></div>
+ <div class="avis">
+  <div class="av"><div class="q">“</div><p>مكان مخصص لشهادة حقيقية من أحد المشاركين، مأخوذة من تعليقات صفحة فيسبوك وبموافقة صاحبها.</p><div class="who"><b></b><span>اسم المتعلم، المدينة</span></div></div>
+  <div class="av"><div class="q">“</div><p>مستواه عند البداية، والنتيجة التي وصل إليها بعد الدورة.</p><div class="who"><b></b><span>اسم المتعلم، المدينة</span></div></div>
+  <div class="av"><div class="q">“</div><p>لا تُنشر أي شهادة دون إذن صاحبها.</p><div class="who"><b></b><span>اسم المتعلم، المدينة</span></div></div>
+ </div>
+</div></section>
+
+<section id="faq" class="band" style="background:var(--soft)"><div class="wrap">
+ <div class="head"><div class="kick">أسئلة شائعة</div><h2>عندك سؤال؟</h2><p class="lead">هذه أكثر الأسئلة تكرارًا. ويمكنك أيضًا سؤال المساعد في أسفل الصفحة.</p></div>
+ <div class="faq" id="faqList"></div>
+</div></section>
+
+<section id="inscription" class="band reg"><div class="wrap">
+ <div>
+  <div class="kick" style="color:#ffb3b4">التسجيل</div>
+  <h2>سجّل الآن في دورتك</h2>
+  <p class="lead">املأ الاستمارة، وتصل رسالتك مباشرة إلى الأستاذ نبيل عبر واتساب مع كل المعلومات.</p>
+  <ul class="contact">
+   <li><span class="ico"><svg><use href="#i-wa"/></svg></span><span>واتساب: <b dir="ltr">0652-104168</b></span></li>
+   <li><span class="ico"><svg><use href="#i-pin"/></svg></span><span>Rue Narjis 202، فاس</span></li>
+   <li><span class="ico"><svg><use href="#i-yt"/></svg></span><span><a href="https://www.youtube.com/@lefrancaisavecnabil">قناة يوتيوب</a> · <a href="https://www.facebook.com/profnabil2022">صفحة فيسبوك</a></span></li>
+  </ul>
+ </div>
+ <form id="form" novalidate>
+  <div class="two">
+   <label>الاسم الكامل<input id="fname" autocomplete="name"></label>
+   <label>المدينة<input id="fcity" autocomplete="address-level2"></label>
+  </div>
+  <label>مستواك الحالي<select id="flevel"><option>مبتدئ (من الصفر)</option><option>أساسي</option><option>متوسط</option><option>متقدم</option></select></label>
+  <label>الدورة المطلوبة<select id="fcourse"><option>الانطلاقة: القراءة والنطق</option><option>الأساس: الأفعال والتصريف</option><option>الطلاقة: التعبير والمحادثة</option><option>لا أعرف بعد، أريد نصيحة</option></select></label>
+  <button class="btn p" type="submit"><svg><use href="#i-wa"/></svg>أرسل طلبي عبر واتساب</button>
+  <div class="ok" id="ok" role="status"></div>
+ </form>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+ <span>© الفرنسية مع نبيل، فاس</span>
+ <span><a href="https://www.facebook.com/profnabil2022">فيسبوك</a><a href="https://www.youtube.com/@lefrancaisavecnabil">يوتيوب</a></span>
+</div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="mbox"><div class="vid" id="vid"></div>
+  <div class="mfoot"><b id="mt"></b><span><a id="ml" href="#" target="_blank" rel="noopener">شاهد على يوتيوب</a> · <button class="btn g" id="mclose" style="min-height:40px;padding:4px 14px">إغلاق</button></span></div>
+ </div>
+</div>
+
+<!-- المساعد -->
+<span class="cb-hint" id="cbHint">عندك سؤال؟ اسألني</span>
+<button class="cb-btn" id="cbBtn" aria-label="افتح المساعد" aria-expanded="false"><svg><use href="#i-chat"/></svg><span class="dot"></span></button>
+<section class="cb" id="cb" aria-label="مساعد الفرنسية مع نبيل">
+ <div class="cb-h"><span class="av2">N</span><div><b>مساعد الفرنسية مع نبيل</b><small>يجيب فورًا</small></div><button id="cbClose" aria-label="إغلاق">×</button></div>
+ <div class="cb-m" id="cbM" aria-live="polite"></div>
+ <div class="qr" id="cbQ"></div>
+ <form class="cb-f" id="cbF"><input id="cbI" placeholder="اكتب سؤالك هنا…" autocomplete="off" aria-label="سؤالك"><button aria-label="إرسال"><svg><use href="#i-send"/></svg></button></form>
+</section>
+
+<script>
+{
+const WA='212652104168',WAL='https://wa.me/'+WA;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+/* menu mobile */
+$('menu').addEventListener('click',()=>{const on=$('nav').classList.toggle('on');$('menu').setAttribute('aria-expanded',on)});
+$('nav').addEventListener('click',e=>{if(e.target.closest('a')){$('nav').classList.remove('on');$('menu').setAttribute('aria-expanded',false)}});
+
+/* parcours */
+const PATHS=[
+ {name:'1. تعلم القراءة',c:['#1d4a3c','#2f6b57','#f8e9b3'],d:'من الأبجدية إلى قراءة الكلمات بطلاقة. ابدأ هنا إذا كنت من الصفر.',v:[
+  ['hCDi3Z3W5Yc','أقوى طريقة لتعلم الأبجدية الفرنسية بسرعة','A B C','الأبجدية'],['ev9kDFKXHbA','تعلم القراءة بالفرنسية بسهولة من الصفر','Lire','القراءة من الصفر'],['PTUX5-db9eE','تعلم القراءة بسرعة للأطفال والمبتدئين','ma mi mo','قراءة سريعة'],['614kYpCXU4E','قراءة المقاطع التي تبدأ بـ A','an · ai · au','المقاطع بحرف A'],['TFJoTOi3OiY','أسرار نطق المقاطع بحرف E','é · è · ê','المقاطع بحرف E'],['2BV9hGZPVhg','قراءة المقاطع IER و IEN و IEU','ier · ien','IER IEN IEU'],['g_1e3VWXK4U','شرح حرف S: النطق الصحيح مع أمثلة','S','نطق حرف S'],['pQbSxS4B9lM','كيف نقرأ حرف G بالفرنسية؟','G','نطق حرف G'],['UF3EL3VQHus','سر نطق حرف T','T','نطق حرف T'],['JrPjarkWyjc','الحروف التي لا تُنطق في آخر الكلمات','peti(t)','الحروف الصامتة'],['w7X5aSeVqDU','أخطاء الجميع في نطق الكلمات الفرنسية','Oups !','أخطاء النطق'],['pW3g_7ZQkwg','لن تواجه صعوبة بعد اليوم في قراءة الكلمات','Bravo !','قراءة الكلمات']]},
+ {name:'2. être و avoir',c:['#0b1f6b','#1a3cb0','#ffd0d0'],d:'الفعلان الأهم في الفرنسية: التصريف والاستعمال.',v:[
+  ['oamo7gtntbU','Le secret de l’utilisation du verbe être','être','سر الاستعمال'],['hbQTpfQ7OV0','La conjugaison du verbe être','je suis','تصريف être'],['GDfSzPYcDGI','فعل AVOIR في الزمن الحاضر مع أمثلة','j\'ai','avoir في الحاضر'],['FHcwLY_LnSw','فعل AVOIR: التصريف والاستعمال في الجمل','avoir','التصريف والجمل'],['8sGmgl14U54','فعل AVOIR واستخداماته الأساسية','il a','الاستخدامات الأساسية'],['LWq3AMHDo6A','متى نستعمل être أو avoir','être / avoir','متى نستعمل؟'],['l-kg33mBPxg','سر استعمال فعل AVOIR','avoir ?','سر الاستعمال']]},
+ {name:'3. الحاضر',c:['#a3242a','#e5383b','#ffe3b3'],d:'تصريف المجموعتين الأولى والثانية في الحاضر، مع تمارين.',v:[
+  ['ny4mZC01Qxc','المجموعة الأولى في الحاضر: أهم 50 فعلا','-er','أهم 50 فعلا'],['lE4bJ9CFEZg','Les verbes du 1er groupe au présent : exercices','je parle','تمارين الحاضر'],['JTCZ-_D3w3M','Les verbes du 2e groupe : la conjugaison','-ir','المجموعة الثانية']]},
+ {name:'4. الأزمنة',c:['#3b2a1a','#8a5a2b','#ffe3b3'],d:'الماضي المركب، المستقبل البسيط، والماضي الناقص.',v:[
+  ['jqeNbc49NVA','Le 1er groupe au passé composé','j\'ai parlé','الماضي المركب'],['g0Hje8JDReQ','Le 2e groupe au passé composé','j\'ai fini','الماضي المركب'],['EFd9jrZqcq4','Le futur simple facile : 1er groupe','je parlerai','المستقبل البسيط'],['hWR4P2BVhlc','Le futur simple du 1er groupe : exercices','-erai','تمارين المستقبل'],['710JmwT39Ag','Le futur simple du 2e groupe étape par étape','je finirai','المستقبل: المجموعة 2'],['dbI9XjIfNAM','فعل AVOIR في المستقبل البسيط','j\'aurai','avoir في المستقبل'],['gfPXrjM9_0A','L’imparfait des verbes en -ir','je finissais','الماضي الناقص']]}
+];
+let seen={};try{seen=JSON.parse(localStorage.getItem('nabil-seen')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('nabil-seen',JSON.stringify(seen))}catch(e){}};
+let cur=0;
+function renderTabs(){$('tabs').innerHTML=PATHS.map((p,i)=>`<button role="tab" aria-selected="${i===cur}" data-i="${i}">${esc(p.name)}</button>`).join('')}
+function cover(c,k,sub,i){const L=[...k].length,fs=L<=2?92:L<=5?60:L<=8?46:L<=11?36:30;
+ let lines='';for(let y=34;y<180;y+=26)lines+=`<line x1="0" y1="${y}" x2="320" y2="${y}" stroke="#fff" stroke-opacity=".08"/>`;
+ return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[0]}"/></linearGradient></defs><rect width="320" height="180" fill="url(#g${i})"/>${lines}<line x1="292" y1="0" x2="292" y2="180" stroke="#e5383b" stroke-opacity=".55" stroke-width="2"/><circle cx="-10" cy="190" r="90" fill="#fff" fill-opacity=".06"/><text x="150" y="${fs>60?112:102}" text-anchor="middle" direction="ltr" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="${fs}" fill="#fff">${esc(k)}</text><text x="276" y="160" text-anchor="start" direction="rtl" font-family="Cairo,sans-serif" font-weight="800" font-size="15" fill="${c[2]}">${esc(sub)}</text></svg>`}
+function renderPath(){const p=PATHS[cur];$('pdesc').textContent=p.d;
+ $('lessons').innerHTML=p.v.map(([id,t,k,sub],i)=>`<li><button data-id="${esc(id)}" data-t="${esc(t)}" class="${seen[id]?'done':''}"><span class="th">${cover(p.c,k,sub,cur+'-'+i)}<span class="n"></span><span class="pl"><svg><use href="#i-play"/></svg></span></span><span class="lt">${esc(t)}</span></button></li>`).join('');
+ const n=p.v.filter(([id])=>seen[id]).length;$('prog').textContent=`${n} من ${p.v.length} دروس`;$('mbar').style.width=(n/p.v.length*100)+'%'}
+function openPath(i){cur=i;renderTabs();renderPath();$('parcours').scrollIntoView()}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;renderTabs();renderPath()});
+const modal=$('modal'),vid=$('vid');
+$('lessons').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;
+ vid.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(b.dataset.t)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+ $('mt').textContent=b.dataset.t;$('ml').href='https://www.youtube.com/watch?v='+encodeURIComponent(id);
+ modal.classList.add('on');$('mclose').focus();seen[id]=1;save();renderPath()});
+const closeM=()=>{modal.classList.remove('on');vid.innerHTML=''};
+$('mclose').addEventListener('click',closeM);
+modal.addEventListener('click',e=>{if(e.target===modal)closeM()});
+renderTabs();renderPath();
+
+/* test de niveau */
+const Q=[
+ ['كيف نقول «صباح الخير» بالفرنسية؟',['Bonjour','Bonsoir','Merci','Au revoir'],0],
+ ['أي حرف لا يُنطق في آخر كلمة <span class="fr">petit</span>؟',['p','i','t','لا يوجد'],2],
+ ['أكمل: <span class="fr">Je ___ marocain.</span>',['ai','suis','es','est'],1],
+ ['أكمل: <span class="fr">Nous ___ deux enfants.</span>',['sommes','avez','avons','ont'],2],
+ ['أكمل: <span class="fr">Tu ___ (parler) français.</span>',['parle','parles','parlez','parlent'],1],
+ ['ما معنى <span class="fr">la maison</span>؟',['السيارة','المدرسة','المنزل','المدينة'],2],
+ ['أكمل: <span class="fr">Ils ___ (finir) leur travail.</span>',['finit','finissez','finissent','finis'],2],
+ ['أي جملة في الماضي المركب صحيحة؟',['<span class="fr">Elle est mangé.</span>','<span class="fr">Elle a mangé.</span>','<span class="fr">Elle a mangée.</span>','<span class="fr">Elle mange hier.</span>'],1],
+ ['أكمل بالمستقبل البسيط: <span class="fr">Demain, je ___ à Fès.</span>',['vais','allais','irai','suis allé'],2],
+ ['أكمل: <span class="fr">Quand j’étais petit, je ___ au football.</span>',['joue','jouais','jouerai','ai joué'],1]
+];
+const LV=[
+ {min:0,lvl:'مبتدئ',f:'مبتدئ (من الصفر)',path:0,c:'الانطلاقة: القراءة والنطق',t:'ابدأ من المسار 1: القراءة. ستبني أساسًا صلبًا في النطق قبل القواعد.'},
+ {min:4,lvl:'أساسي',f:'أساسي',path:1,c:'الأساس: الأفعال والتصريف',t:'تقرأ وتفهم الكلمات الأساسية. الخطوة التالية: إتقان être و avoir ثم الحاضر.'},
+ {min:7,lvl:'متوسط',f:'متوسط',path:3,c:'الأساس: الأفعال والتصريف',t:'لديك أساس جيد. ركّز على الأزمنة: الماضي المركب، المستقبل والماضي الناقص.'},
+ {min:9,lvl:'متقدم',f:'متقدم',path:3,c:'الطلاقة: التعبير والمحادثة',t:'مستواك جيد جدًا. ما ينقصك الآن هو الممارسة والتعبير، وهنا تفيدك الدورة المؤطرة.'}
+];
+const box=$('qbox');let qi=0,score=0;
+function showQ(){if(qi===Q.length)return showR();const [q,o]=Q[qi];
+ box.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="qn">السؤال ${qi+1} من ${Q.length}</div><div class="qq">${q}</div><div class="opts">${o.map((x,i)=>`<button data-i="${i}">${x}</button>`).join('')}</div>`}
+function showR(){const r=[...LV].reverse().find(l=>score>=l.min);
+ box.innerHTML=`<div class="bar"><i style="width:100%"></i></div><div class="res"><p class="qn">نتيجتك: ${score} من ${Q.length}</p><h3>مستواك: <span class="lvl">${r.lvl}</span></h3><p>${r.t}</p><div class="cta"><button class="btn p" id="goPath">ابدأ مسارك الآن</button><a class="btn g" href="#inscription" id="goReg">أريد دورة مؤطرة</a><button class="btn g" id="again">أعد الاختبار</button></div></div>`;
+ $('goPath').onclick=()=>openPath(r.path);
+ $('goReg').onclick=()=>{setSel('fcourse',r.c);setSel('flevel',r.f)};
+ $('again').onclick=()=>{qi=0;score=0;showQ()}}
+box.addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;if(+b.dataset.i===Q[qi][2])score++;qi++;showQ()});
+showQ();
+
+/* inscription -> WhatsApp */
+function setSel(id,v){const s=$(id);for(const o of s.options)if(o.text===v)s.value=o.value}
+document.querySelectorAll('[data-c]').forEach(a=>a.addEventListener('click',()=>setSel('fcourse',a.dataset.c)));
+$('form').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>$(id).value.trim();const ok=$('ok');ok.style.display='block';
+ if(!v('fname')){$('fname').focus();ok.textContent='المرجو كتابة الاسم.';return}
+ const msg=`السلام عليكم أستاذ نبيل،\nالاسم: ${v('fname')}\nالمدينة: ${v('fcity')||'-'}\nالمستوى: ${v('flevel')}\nالدورة: ${v('fcourse')}\nأريد التسجيل، المرجو تزويدي بالتفاصيل.`;
+ const url=`${WAL}?text=${encodeURIComponent(msg)}`;
+ ok.innerHTML=`طلبك جاهز. <a href="${url}" target="_blank" rel="noopener">اضغط هنا لفتح واتساب وإرسال الرسالة</a>`;
+ try{window.open(url,'_blank')}catch(err){}});
+
+/* ===== المساعد: أسئلة وأجوبة محددة مسبقًا =====
+   كل جواب يجب أن يراجعه الأستاذ نبيل قبل النشر.
+   k = كلمات مفتاحية (عربية، دارجة، فرنسية) ، q = السؤال كما يظهر ، a = الجواب ، go = زر إجراء اختياري */
+const KB=[
+ {q:'كيف أبدأ إذا كنت من الصفر؟',k:['صفر','مبتدئ','نبدا','نبدأ','ابدا','أبدأ','بداية','debut','zero','commencer'],a:'مرحبا بك! ابدأ باختبار المستوى (دقيقتان)، ثم تابع المسار 1: تعلم القراءة، درسًا بعد درس وبالترتيب.',go:['اختبر مستواك','#test']},
+ {q:'هل الدروس مجانية؟',k:['مجان','فابور','بلاش','gratuit','free','بالمجان','fabor','batel'],a:'نعم، كل دروس الفيديو في المسارات مجانية على يوتيوب وفيسبوك.\nأما الدورات التكوينية المؤطرة (متابعة شخصية وتمارين مصححة) فهي بمقابل.',go:['شاهد الدروس','#parcours']},
+ {q:'ما هي الدورات المتوفرة؟',k:['دورة','دورات','تكوين','formation','cours','كورس','برنامج'],a:'هناك ثلاث دورات حسب المستوى:\n1. الانطلاقة: القراءة والنطق\n2. الأساس: الأفعال والتصريف\n3. الطلاقة: التعبير والمحادثة',go:['اطلع على الدورات','#formations']},
+ {q:'كم ثمن الدورة؟',k:['ثمن','بشحال','شحال','سعر','تمن','prix','tarif','combien','فلوس','درهم','chhal','bchhal','ch7al','b9ach','dh'],a:'الثمن يختلف حسب الدورة والمدة. أرسل للأستاذ نبيل رسالة على واتساب وسيرسل لك التفاصيل والعروض الحالية.',wa:'السلام عليكم، أريد معرفة ثمن الدورات.'},
+ {q:'هل الدراسة عن بعد أم حضوريًا؟',k:['بعد','حضوري','اونلاين','أونلاين','online','en ligne','presentiel','فاس','مكان','زوم','zoom'],a:'لمعرفة طريقة الدراسة ومواعيد الدورة القادمة، راسل الأستاذ نبيل مباشرة على واتساب.',wa:'السلام عليكم، هل الدورة عن بعد أم حضوريًا؟ ومتى تبدأ الدورة القادمة؟'},
+ {q:'كم من الوقت أحتاج لأتقن الفرنسية؟',k:['وقت','مدة','شهر','شهور','سرعة','بسرعة','temps','durée','combien de temps','قداش'],a:'يعتمد ذلك على مستواك ووقت المراجعة اليومي. الدروس قصيرة (2 إلى 8 دقائق)، والمهم هو الانتظام: درس كل يوم مع التطبيق.\nاختبار المستوى يحدد لك نقطة الانطلاق.',go:['اختبر مستواك','#test']},
+ {q:'هل الدروس مناسبة للأطفال؟',k:['طفل','أطفال','اطفال','ولدي','بنتي','enfant','تلميذ','تلاميذ','صغير','weld','wlad','drari','bent','tfl'],a:'نعم، مسار القراءة مناسب للأطفال والمبتدئين، وفيه درس خاص: «تعلم القراءة بسرعة للأطفال والمبتدئين».',go:['مسار القراءة','path:0']},
+ {q:'كيف أسجل في دورة؟',k:['سجل','تسجيل','نسجل','inscri','inscription','انخرط','اشترك','nsejel','tsjil','nsjl'],a:'املأ استمارة التسجيل في أسفل الصفحة (الاسم، المستوى، الدورة)، وستصل رسالتك مباشرة إلى الأستاذ عبر واتساب.',go:['استمارة التسجيل','#inscription']},
+ {q:'كيف أتواصل مع الأستاذ؟',k:['تواصل','اتصل','رقم','واتساب','whatsapp','numero','numéro','عنوان','adresse','هاتف'],a:'واتساب: 0652-104168\nالعنوان: Rue Narjis 202، فاس',wa:'السلام عليكم أستاذ نبيل،'},
+ {q:'كيف أتقن تصريف الأفعال؟',k:['تصريف','افعال','أفعال','conjugaison','verbe','être','avoir','etre'],a:'ابدأ بالفعلين être و avoir (المسار 2)، ثم أفعال المجموعتين الأولى والثانية في الحاضر (المسار 3)، ثم باقي الأزمنة (المسار 4).',go:['مسار être و avoir','path:1']},
+ {q:'أجد صعوبة في النطق والقراءة',k:['نطق','قراءة','نقرا','نقرأ','prononciation','lire','lecture','حروف'],a:'هذا طبيعي في البداية. مسار القراءة يشرح نطق الحروف والمقاطع والحروف التي لا تُنطق، خطوة بخطوة.',go:['مسار القراءة','path:0']}
+];
+const norm=s=>s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ًٌٍَُِّْ؟?!.,،]/g,' ');
+function match(text){const t=norm(text);let best=null,bs=0;
+ for(const it of KB){let s=0;for(const k of it.k)if(t.includes(norm(k).trim()))s+=k.length>3?2:1;if(norm(it.q).trim()===t.trim())s+=10;if(s>bs){bs=s;best=it}}
+ return bs>0?best:null}
+const M=$('cbM');let started=false;
+function add(cls,html){const d=document.createElement('div');d.className='msg '+cls;d.innerHTML=html;M.appendChild(d);M.scrollTop=M.scrollHeight;return d}
+function botSay(it){const t=document.createElement('div');t.className='msg b typing';t.innerHTML='<i></i><i></i><i></i>';M.appendChild(t);M.scrollTop=M.scrollHeight;
+ setTimeout(()=>{t.remove();
+  if(!it){add('b',`لم أفهم سؤالك جيدًا. اختر سؤالًا من الأسفل، أو <a href="${WAL}" target="_blank" rel="noopener">راسل الأستاذ نبيل على واتساب</a> وسيجيبك شخصيًا.`);return}
+  let extra='';
+  if(it.go)extra=`\n<a href="#" data-go="${esc(it.go[1])}">← ${esc(it.go[0])}</a>`;
+  if(it.wa)extra=`\n<a href="${WAL}?text=${encodeURIComponent(it.wa)}" target="_blank" rel="noopener">← راسل الأستاذ على واتساب</a>`;
+  add('b',esc(it.a)+extra)},650)}
+function renderQR(){$('cbQ').innerHTML=KB.slice(0,9).map((it,i)=>`<button data-k="${i}">${esc(it.q)}</button>`).join('')}
+function openCB(){$('cb').classList.add('on');$('cbBtn').setAttribute('aria-expanded',true);$('cbHint').style.display='none';
+ if(!started){started=true;add('b','السلام عليكم 👋\nأنا مساعد «الفرنسية مع نبيل». اختر سؤالك من الأسفل أو اكتبه بكلماتك.');renderQR()}
+ setTimeout(()=>$('cbI').focus(),50)}
+function closeCB(){$('cb').classList.remove('on');$('cbBtn').setAttribute('aria-expanded',false)}
+$('cbBtn').addEventListener('click',()=>$('cb').classList.contains('on')?closeCB():openCB());
+$('cbHint').addEventListener('click',openCB);$('cbHint').style.cursor='pointer';
+setTimeout(()=>{$('cbHint').style.display='none'},12000);
+$('cbClose').addEventListener('click',closeCB);
+$('cbQ').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const it=KB[+b.dataset.k];add('u',esc(it.q));botSay(it)});
+$('cbF').addEventListener('submit',e=>{e.preventDefault();const v=$('cbI').value.trim();if(!v)return;$('cbI').value='';add('u',esc(v));botSay(match(v))});
+M.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const g=a.dataset.go;
+ if(window.innerWidth<700)closeCB();
+ if(g.startsWith('path:'))openPath(+g.slice(5));else document.querySelector(g)?.scrollIntoView()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeM();closeCB()}});
+
+/* FAQ = mêmes réponses que l'assistant */
+$('faqList').innerHTML=KB.slice(0,8).map(it=>`<details><summary>${esc(it.q)}</summary><p>${esc(it.a).replace(/\n/g,'<br>')}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
