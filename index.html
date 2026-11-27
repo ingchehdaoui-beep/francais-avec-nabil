@@ -170,6 +170,12 @@ footer a{text-decoration:none;margin-inline-start:14px}
 .mbox{background:var(--card);color:var(--ink);border-radius:18px;width:min(880px,100%);overflow:hidden}
 .vid{position:relative;aspect-ratio:16/9;background:#000}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;flex-wrap:wrap}
+.wa-btn{position:fixed;bottom:20px;right:20px;z-index:50;display:flex;align-items:center;gap:10px;height:60px;padding:0 20px 0 14px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font:800 16px Cairo,sans-serif;box-shadow:0 16px 30px -10px rgba(37,211,102,.75)}
+.wa-btn svg{width:32px;height:32px;flex:none}
+.wa-btn:hover{filter:brightness(1.05);transform:translateY(-2px)}
+@media (prefers-reduced-motion:no-preference){.wa-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 2.4s infinite}@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}}
+.wa-link{color:#7ee2a8;font-weight:800}
+@media(max-width:600px){.wa-btn{width:56px;height:56px;padding:0;justify-content:center;right:14px;bottom:14px}.wa-btn span{display:none}}
 /* chatbot */
 .cb-btn{position:fixed;bottom:20px;left:20px;z-index:50;width:64px;height:64px;border-radius:50%;border:0;background:var(--red);color:#fff;cursor:pointer;box-shadow:0 16px 30px -10px rgba(229,56,59,.8);display:grid;place-items:center}
 .cb-btn svg{width:30px;height:30px}
@@ -232,6 +238,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
   <div class="cta">
    <a class="btn p" href="#test"><svg><use href="#i-test"/></svg>اختبر مستواك مجانًا</a>
    <a class="btn w" href="#parcours"><svg><use href="#i-play"/></svg>ابدأ الدرس الأول</a>
+   <a class="btn g" href="https://wa.me/212652104168" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>واتساب الأستاذ</a>
   </div>
   <div class="trust">
    <span><svg><use href="#i-check"/></svg>شرح بالعربية والدارجة</span>
@@ -326,7 +333,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
   <h2>سجّل الآن في دورتك</h2>
   <p class="lead">املأ الاستمارة، وتصل رسالتك مباشرة إلى الأستاذ نبيل عبر واتساب مع كل المعلومات.</p>
   <ul class="contact">
-   <li><span class="ico"><svg><use href="#i-wa"/></svg></span><span>واتساب: <b dir="ltr">0652-104168</b></span></li>
+   <li><span class="ico"><svg><use href="#i-wa"/></svg></span><span>واتساب: <a class="wa-link" href="https://wa.me/212652104168" target="_blank" rel="noopener" dir="ltr">0652-104168</a></span></li>
    <li><span class="ico"><svg><use href="#i-pin"/></svg></span><span>Rue Narjis 202، فاس</span></li>
    <li><span class="ico"><svg><use href="#i-yt"/></svg></span><span><a href="https://www.youtube.com/@lefrancaisavecnabil">قناة يوتيوب</a> · <a href="https://www.facebook.com/profnabil2022">صفحة فيسبوك</a></span></li>
   </ul>
@@ -355,6 +362,7 @@ footer a{text-decoration:none;margin-inline-start:14px}
  </div>
 </div>
 
+<a class="wa-btn" id="waBtn" href="https://wa.me/212652104168?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D9%86%D8%A8%D9%8A%D9%84%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%88%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9." target="_blank" rel="noopener" aria-label="تواصل مع الأستاذ نبيل على واتساب"><svg><use href="#i-wa"/></svg><span>راسل الأستاذ</span></a>
 <!-- المساعد -->
 <span class="cb-hint" id="cbHint">عندك سؤال؟ اسألني</span>
 <button class="cb-btn" id="cbBtn" aria-label="افتح المساعد" aria-expanded="false"><svg><use href="#i-chat"/></svg><span class="dot"></span></button>
